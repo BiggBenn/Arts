@@ -19,13 +19,14 @@ namespace CoreOfArts.Blocks
         public override void DoSmelt(IWorldAccessor world, ISlotProvider cookingSlotsProvider, ItemSlot inputSlot, ItemSlot outputSlot)
         {
             ItemStack[] stacks = GetCookingStacks(cookingSlotsProvider);
-            CookingRecipe recipe = GetMatchingCookingRecipe(world, stacks);
+            int quantityServings;
+            CookingRecipe recipe = GetMatchingCookingRecipe(world, stacks, out quantityServings);
 
             Block block = world.GetBlock(CodeWithVariant("type", "cooked"));
 
             if (recipe == null) return;
             
-            int quantityServings = recipe.GetQuantityServings(stacks);
+            // = recipe.GetQuantityServings(stacks);
 
             if (recipe.CooksInto != null)
             {
