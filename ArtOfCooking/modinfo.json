@@ -1,14 +1,14 @@
 {
   "type": "code",
-  "modid": "artofcooking",
-  "name": "Art of Cooking",
+  "modid": "artofcookingv024g121",
+  "name": "Art of Cooking 0.2.4 for gameversion 1.21",
   "authors": [
     "Fedarmens"
   ],
   "description": "Bronze kitchen appliances. Kneading dough and shawarma.",
-  "version": "0.2.3",
+  "version": "0.2.4",
   "dependencies": {
     "game": "",
-    "coreofarts": "0.2.0"
+    "coreofartsv023g121": "0.2.3"
   }
 }
